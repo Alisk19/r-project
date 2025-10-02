@@ -1,0 +1,975 @@
+/* Dark Theme with Purple Accents */
+
+/* Main theme colors */
+:root {
+  --primary-purple: #9C27B0;
+  --primary-purple-dark: #7B1FA2;
+  --primary-purple-light: #E1BEE7;
+  --secondary-purple: #BA68C8;
+  --accent-purple: #CE93D8;
+  --dark-bg: #121212;
+  --dark-surface: #1E1E1E;
+  --dark-surface-2: #2C2C2C;
+  --text-light: #ffffff;
+  --text-dark: #ffffff;
+  --text-muted: #B3B3B3;
+  --border-dark: #404040;
+  --shadow: rgba(0,0,0,0.3);
+  --purple-glow: rgba(156, 39, 176, 0.3);
+}
+
+/* Body and main layout */
+.theme-light body { 
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  color: var(--text-light);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+}
+
+/* Header styling */
+.navbar-static-top { 
+  background: linear-gradient(90deg, var(--dark-surface) 0%, var(--dark-surface-2) 100%);
+  box-shadow: 0 4px 20px var(--shadow);
+  border-bottom: 3px solid var(--primary-purple);
+}
+
+.skin-blue .main-header .logo { 
+  background: linear-gradient(90deg, var(--primary-purple-dark) 0%, var(--primary-purple) 100%);
+  color: var(--text-light);
+  font-weight: 600;
+  font-size: 18px;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+/* Sidebar styling */
+.skin-blue .main-sidebar {
+  background: linear-gradient(180deg, var(--dark-surface) 0%, var(--dark-bg) 100%);
+  box-shadow: 2px 0 15px var(--shadow);
+  border-right: 2px solid var(--primary-purple);
+}
+
+/* Sidebar sections with enhanced styling */
+.sidebar-section { 
+  margin: 20px 12px;
+  background: rgba(28, 28, 28, 0.8);
+  border-radius: 12px;
+  padding: 18px;
+  border: 1px solid var(--border-dark);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  min-height: auto;
+  overflow: visible;
+}
+
+/* Sidebar headings with purple background */
+.sidebar-section strong { 
+  display: block;
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  background: linear-gradient(135deg, var(--primary-purple) 0%, var(--secondary-purple) 100%);
+  color: var(--text-light);
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 12px var(--purple-glow);
+  text-align: center;
+  border: 2px solid var(--accent-purple);
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+  line-height: 1.4;
+}
+
+/* Ensure headings are always visible and not affected by selection */
+.sidebar-section strong:hover,
+.sidebar-section strong:focus,
+.sidebar-section strong:active {
+  background: linear-gradient(135deg, var(--secondary-purple) 0%, var(--primary-purple) 100%) !important;
+  color: var(--text-light) !important;
+  border: 2px solid var(--primary-purple-light) !important;
+  box-shadow: 0 6px 16px rgba(156, 39, 176, 0.5) !important;
+  transform: translateY(-2px) !important;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5) !important;
+}
+
+/* Enhanced input styling */
+.sidebar-section input, .sidebar-section select {
+  border-radius: 8px;
+  border: 2px solid var(--border-dark);
+  padding: 10px 12px;
+  transition: all 0.3s ease;
+  background: var(--dark-surface-2);
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+.sidebar-section input:focus, .sidebar-section select:focus {
+  border-color: var(--primary-purple);
+  box-shadow: 0 0 12px var(--purple-glow);
+  outline: none;
+  background: var(--dark-surface);
+}
+
+/* Enhanced button styling */
+.btn-primary { 
+  background: linear-gradient(135deg, var(--primary-purple) 0%, var(--primary-purple-dark) 100%);
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px var(--purple-glow);
+  color: var(--text-light);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--secondary-purple) 0%, var(--primary-purple) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(156, 39, 176, 0.4);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(76, 175, 80, 0.3);
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #45a049 0%, #4CAF50 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(76, 175, 80, 0.4);
+}
+
+.btn-default {
+  background: linear-gradient(135deg, var(--dark-surface-2) 0%, var(--dark-surface) 100%);
+  border: 2px solid var(--primary-purple);
+  color: var(--text-light);
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.btn-default:hover {
+  background: linear-gradient(135deg, var(--primary-purple) 0%, var(--secondary-purple) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px var(--purple-glow);
+}
+
+.btn-block { 
+  width: 100%; 
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+/* Box styling */
+.box.box-primary { 
+  border-top-color: var(--primary-purple);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px var(--shadow);
+  border: 1px solid var(--border-dark);
+  background: var(--dark-surface);
+}
+
+.box.box-primary .box-header {
+  background: linear-gradient(135deg, rgba(156, 39, 176, 0.1) 0%, rgba(186, 104, 200, 0.1) 100%);
+  border-bottom: 2px solid var(--primary-purple);
+  border-radius: 12px 12px 0 0;
+}
+
+.box.box-primary .box-header h3 {
+  color: var(--text-light);
+  font-weight: 600;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+}
+
+.box.box-info {
+  background: var(--dark-surface);
+  border: 1px solid var(--border-dark);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px var(--shadow);
+}
+
+.box.box-info .box-header {
+  background: linear-gradient(135deg, rgba(156, 39, 176, 0.1) 0%, rgba(186, 104, 200, 0.1) 100%);
+  border-bottom: 2px solid var(--accent-purple);
+  border-radius: 12px 12px 0 0;
+}
+
+.box.box-info .box-header h3 {
+  color: var(--text-light);
+  font-weight: 600;
+}
+
+/* Progress bar */
+.progress-bar { 
+  background: linear-gradient(90deg, var(--primary-purple) 0%, var(--accent-purple) 100%);
+  border-radius: 4px;
+  box-shadow: 0 2px 8px var(--purple-glow);
+}
+
+/* App container */
+#app-container { 
+  background: transparent;
+}
+
+#app-container .box { 
+  border-radius: 12px;
+  box-shadow: 0 4px 16px var(--shadow);
+  border: 1px solid var(--border-dark);
+  background: var(--dark-surface);
+}
+
+/* Navigation tabs */
+.nav-tabs {
+  border-bottom: 2px solid var(--primary-purple);
+  background: var(--dark-surface-2);
+  border-radius: 8px 8px 0 0;
+  padding: 8px 8px 0 8px;
+}
+
+.nav-tabs > li > a {
+  border-radius: 8px 8px 0 0;
+  margin-right: 4px;
+  transition: all 0.3s ease;
+  color: var(--text-muted);
+  font-weight: 500;
+  background: transparent;
+  border: 1px solid transparent;
+}
+
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.nav-tabs > li.active > a:focus {
+  background: var(--primary-purple);
+  color: var(--text-light);
+  border-color: var(--primary-purple);
+  box-shadow: 0 2px 8px var(--purple-glow);
+}
+
+.nav-tabs > li > a:hover {
+  background: rgba(156, 39, 176, 0.2);
+  color: var(--primary-purple-light);
+  border-color: var(--accent-purple);
+}
+
+/* Tab content */
+.tab-content { 
+  padding: 16px;
+  background: var(--dark-surface);
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 4px 16px var(--shadow);
+  color: var(--text-light);
+}
+
+/* Welcome panel */
+.well {
+  background: linear-gradient(135deg, rgba(156, 39, 176, 0.1) 0%, rgba(186, 104, 200, 0.1) 100%);
+  border: 2px solid var(--primary-purple);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px var(--purple-glow);
+  color: var(--text-light);
+}
+
+.well h4 {
+  color: var(--primary-purple-light);
+  text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+}
+
+.well p {
+  color: var(--text-muted);
+}
+
+/* File input styling */
+.file-input-wrapper {
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+  background: var(--primary-purple);
+  color: var(--text-light);
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px var(--purple-glow);
+}
+
+.file-input-wrapper:hover {
+  background: var(--secondary-purple);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(156, 39, 176, 0.4);
+}
+
+/* Slider styling */
+.irs-bar {
+  background: linear-gradient(90deg, var(--primary-purple) 0%, var(--accent-purple) 100%);
+  box-shadow: 0 2px 4px var(--purple-glow);
+}
+
+.irs-handle {
+  background: var(--primary-purple);
+  border: 3px solid var(--text-light);
+  box-shadow: 0 2px 8px rgba(156, 39, 176, 0.4);
+}
+
+.irs-line {
+  background: var(--dark-surface-2);
+  border: 1px solid var(--border-dark);
+}
+
+/* Data table styling */
+.dataTables_wrapper {
+  background: var(--dark-surface);
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 12px var(--shadow);
+  color: var(--text-light);
+}
+
+.dataTables_wrapper .dataTables_filter input {
+  border: 2px solid var(--border-dark);
+  border-radius: 6px;
+  padding: 8px 12px;
+  background: var(--dark-surface-2);
+  color: var(--text-light);
+}
+
+.dataTables_wrapper .dataTables_filter input:focus {
+  border-color: var(--primary-purple);
+  box-shadow: 0 0 8px var(--purple-glow);
+}
+
+.dataTables_wrapper table {
+  color: var(--text-light);
+  background: var(--dark-surface);
+}
+
+.dataTables_wrapper table thead th {
+  background: var(--primary-purple);
+  color: var(--text-light);
+  border-bottom: 2px solid var(--accent-purple);
+}
+
+.dataTables_wrapper table tbody tr {
+  background: var(--dark-surface);
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.dataTables_wrapper table tbody tr:hover {
+  background: rgba(156, 39, 176, 0.1);
+}
+
+/* Fix dropdown overlap issues */
+.bootstrap-select .dropdown-menu {
+  z-index: 9999 !important;
+  position: absolute !important;
+  max-height: 300px !important;
+  overflow-y: auto !important;
+  background: #000000 !important;
+  border: 1px solid #333333 !important;
+  color: #ffffff !important;
+}
+
+.picker-input .dropdown-menu {
+  z-index: 9999 !important;
+  position: absolute !important;
+  max-height: 300px !important;
+  overflow-y: auto !important;
+  background: #000000 !important;
+  border: 1px solid #333333 !important;
+  color: #ffffff !important;
+}
+
+/* Universal dropdown text visibility - More aggressive targeting */
+.dropdown-menu,
+.dropdown-menu *,
+.dropdown-menu li,
+.dropdown-menu li *,
+.dropdown-menu a,
+.dropdown-menu span,
+.dropdown-menu div,
+.picker-input .dropdown-menu,
+.picker-input .dropdown-menu *,
+.picker-input .dropdown-menu li,
+.picker-input .dropdown-menu li *,
+.picker-input .dropdown-menu a,
+.picker-input .dropdown-menu span,
+.picker-input .dropdown-menu div,
+.bootstrap-select .dropdown-menu,
+.bootstrap-select .dropdown-menu *,
+.bootstrap-select .dropdown-menu li,
+.bootstrap-select .dropdown-menu li *,
+.bootstrap-select .dropdown-menu a,
+.bootstrap-select .dropdown-menu span,
+.bootstrap-select .dropdown-menu div {
+  color: #ffffff !important;
+  background-color: transparent !important;
+}
+
+/* Force visibility on all dropdown content */
+.dropdown-menu .dropdown-item,
+.dropdown-menu .dropdown-item *,
+.dropdown-menu li,
+.dropdown-menu li *,
+.dropdown-menu a,
+.dropdown-menu span,
+.picker-input .dropdown-menu .dropdown-item,
+.picker-input .dropdown-menu .dropdown-item *,
+.picker-input .dropdown-menu li,
+.picker-input .dropdown-menu li *,
+.picker-input .dropdown-menu a,
+.picker-input .dropdown-menu span,
+.bootstrap-select .dropdown-menu .dropdown-item,
+.bootstrap-select .dropdown-menu .dropdown-item *,
+.bootstrap-select .dropdown-menu li,
+.bootstrap-select .dropdown-menu li *,
+.bootstrap-select .dropdown-menu a,
+.bootstrap-select .dropdown-menu span {
+  color: #000000 !important;
+  background-color: transparent !important;
+  text-shadow: none !important;
+}
+
+/* Ensure all dropdown items are visible */
+.dropdown-menu li,
+.dropdown-menu li a,
+.picker-input .dropdown-menu li,
+.picker-input .dropdown-menu li a,
+.bootstrap-select .dropdown-menu li,
+.bootstrap-select .dropdown-menu li a {
+  color: #000000 !important;
+  background: transparent !important;
+}
+
+.dropdown-menu li:hover,
+.dropdown-menu li a:hover,
+.picker-input .dropdown-menu li:hover,
+.picker-input .dropdown-menu li a:hover,
+.bootstrap-select .dropdown-menu li:hover,
+.bootstrap-select .dropdown-menu li a:hover {
+  background: var(--primary-purple) !important;
+  color: var(--text-light) !important;
+}
+
+/* Ensure sidebar sections have proper z-index stacking */
+.sidebar-section {
+  position: relative;
+  z-index: 1;
+}
+
+.sidebar-section:nth-child(2) {
+  z-index: 2;
+}
+
+.sidebar-section:nth-child(3) {
+  z-index: 1;
+}
+
+.sidebar-section:nth-child(4) {
+  z-index: 1;
+}
+
+.sidebar-section:nth-child(5) {
+  z-index: 1;
+}
+
+.sidebar-section:nth-child(6) {
+  z-index: 1;
+}
+
+/* Fix picker input styling */
+.picker-input {
+  margin-bottom: 15px;
+}
+
+/* Additional dropdown fixes */
+.skin-blue .main-sidebar .dropdown-menu {
+  z-index: 9999 !important;
+  position: absolute !important;
+  background: #ffffff !important;
+  border: 2px solid var(--primary-purple) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 12px var(--shadow) !important;
+  max-height: 250px !important;
+  overflow-y: auto !important;
+  color: #000000 !important;
+}
+
+.skin-blue .main-sidebar .dropdown-menu .dropdown-item {
+  color: #000000 !important;
+  background: transparent !important;
+  padding: 10px 16px !important;
+  transition: all 0.3s ease !important;
+  border-bottom: 1px solid var(--border-dark) !important;
+  font-weight: 500 !important;
+}
+
+.skin-blue .main-sidebar .dropdown-menu .dropdown-item:hover {
+  background: var(--primary-purple) !important;
+  color: var(--text-light) !important;
+  transform: translateX(5px) !important;
+}
+
+.skin-blue .main-sidebar .dropdown-menu .dropdown-item.active {
+  background: var(--secondary-purple) !important;
+  color: var(--text-light) !important;
+  font-weight: 600 !important;
+}
+
+.skin-blue .main-sidebar .dropdown-menu .dropdown-item.selected {
+  background: var(--primary-purple) !important;
+  color: var(--text-light) !important;
+  font-weight: 600 !important;
+}
+
+/* Picker specific dropdown styling */
+.picker-input .dropdown-menu {
+  background: var(--primary-purple) !important;
+  border: 2px solid var(--primary-purple) !important;
+  color: #ffffff !important;
+  z-index: 9999 !important;
+}
+
+.picker-input .dropdown-menu .dropdown-item {
+  color: #ffffff !important;
+  background: transparent !important;
+  padding: 10px 16px !important;
+  border-bottom: 1px solid var(--border-dark) !important;
+}
+
+.picker-input .dropdown-menu .dropdown-item:hover {
+  background: var(--primary-purple) !important;
+  color: var(--text-light) !important;
+}
+
+.picker-input .dropdown-menu .dropdown-item.active {
+  background: var(--secondary-purple) !important;
+  color: var(--text-light) !important;
+}
+
+/* Bootstrap select specific styling */
+.bootstrap-select .dropdown-menu {
+  background: #ffffff !important;
+  border: 1px solid var(--border-dark) !important;
+  color: #000000 !important;
+}
+
+.bootstrap-select .dropdown-menu li a {
+  color: #ffffff !important;
+  background: transparent !important;
+  padding: 10px 16px !important;
+  border-bottom: 1px solid var(--border-dark) !important;
+}
+
+.bootstrap-select .dropdown-menu li a:hover {
+  background: var(--primary-purple) !important;
+  color: var(--text-light) !important;
+}
+
+.bootstrap-select .dropdown-menu li.selected a {
+  background: var(--secondary-purple) !important;
+  color: var(--text-light) !important;
+}
+
+/* Action buttons in dropdown */
+.dropdown-menu .dropdown-divider {
+  border-top: 1px solid var(--primary-purple) !important;
+  margin: 5px 0 !important;
+}
+
+.dropdown-menu .btn-group-justified .btn {
+  background: var(--dark-surface-2) !important;
+  color: var(--text-light) !important;
+  border: 1px solid var(--primary-purple) !important;
+  margin: 2px !important;
+  border-radius: 4px !important;
+}
+
+.dropdown-menu .btn-group-justified .btn:hover {
+  background: var(--primary-purple) !important;
+  color: var(--text-light) !important;
+}
+
+/* Shiny pickerInput specific fixes */
+.picker-input .dropdown-menu ul {
+  background: #ffffff !important;
+  color: #000000 !important;
+}
+
+.picker-input .dropdown-menu ul li {
+  background: transparent !important;
+  color: #000000 !important;
+  border-bottom: 1px solid var(--border-dark) !important;
+}
+
+.picker-input .dropdown-menu ul li a {
+  background: transparent !important;
+  color: #000000 !important;
+  padding: 10px 16px !important;
+}
+
+.picker-input .dropdown-menu ul li a:hover {
+  background: var(--primary-purple) !important;
+  color: #ffffff !important;
+}
+
+.picker-input .dropdown-menu ul li a.selected {
+  background: var(--secondary-purple) !important;
+  color: #ffffff !important;
+}
+
+/* Bootstrap-select specific overrides */
+.bootstrap-select .dropdown-menu ul {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+.bootstrap-select .dropdown-menu ul li {
+  background: transparent !important;
+  color: #000000 !important;
+}
+
+.bootstrap-select .dropdown-menu ul li a {
+  background: transparent !important;
+  color: #ffffff !important;
+  padding: 10px 16px !important;
+}
+
+.bootstrap-select .dropdown-menu ul li a:hover {
+  background: var(--primary-purple) !important;
+  color: #ffffff !important;
+}
+
+.bootstrap-select .dropdown-menu ul li.selected a {
+  background: var(--secondary-purple) !important;
+  color: #ffffff !important;
+}
+
+/* General dropdown list styling */
+.dropdown-menu ul {
+  background: #000000 !important;
+  color: #ffffff !important;
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.dropdown-menu ul li {
+  background: transparent !important;
+  color: #000000 !important;
+  border-bottom: 1px solid var(--border-dark) !important;
+  list-style: none !important;
+}
+
+.dropdown-menu ul li a {
+  background: transparent !important;
+  color: #000000 !important;
+  padding: 10px 16px !important;
+  display: block !important;
+  text-decoration: none !important;
+}
+
+.dropdown-menu ul li a:hover {
+  background: var(--primary-purple) !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+.dropdown-menu ul li.selected a {
+  background: var(--secondary-purple) !important;
+  color: #ffffff !important;
+}
+
+/* Force all text elements to be black */
+.dropdown-menu * {
+  color: #000000 !important;
+}
+
+.dropdown-menu .text {
+  color: #000000 !important;
+}
+
+.dropdown-menu .option {
+  color: #000000 !important;
+  background: transparent !important;
+}
+
+/* CRITICAL FIX: Dropdown toggle button visibility */
+.bootstrap-select .btn-default {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 2px solid var(--border-dark) !important;
+}
+
+.bootstrap-select .btn-default:hover {
+  background: #f8f9fa !important;
+  color: #000000 !important;
+  border-color: var(--primary-purple) !important;
+}
+
+/* Fix for dropdown placeholder text */
+.bootstrap-select .filter-option {
+  color: #000000 !important;
+}
+
+/* Fix for "Select All", "Deselect All", "Nothing selected" text */
+.bootstrap-select .dropdown-menu .bs-select-all,
+.bootstrap-select .dropdown-menu .bs-deselect-all,
+.bootstrap-select .dropdown-menu .no-results {
+  color: #ffffff !important;
+  background: transparent !important;
+  font-weight: 500 !important;
+}
+
+.bootstrap-select .dropdown-menu .bs-select-all:hover,
+.bootstrap-select .dropdown-menu .bs-deselect-all:hover {
+  background: #00000020 !important;
+  color: #ffffff !important;
+}
+
+/* Align Select All / Deselect All buttons */
+.bootstrap-select .dropdown-menu .bs-actionsbox {
+  padding: 6px 8px !important;
+}
+.bootstrap-select .dropdown-menu .bs-actionsbox .btn-group {
+  display: flex !important;
+  gap: 6px !important;
+  justify-content: flex-start !important;
+}
+.bootstrap-select .dropdown-menu .bs-actionsbox .btn-group .btn {
+  width: auto !important;
+  flex: 0 0 auto !important;
+}
+
+/* Fix for selected items count and placeholder */
+.bootstrap-select .bs-placeholder {
+  color: #000000 !important;
+}
+
+/* Ensure all text in dropdown toggle is visible */
+.bootstrap-select > .dropdown-toggle {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 2px solid var(--border-dark) !important;
+}
+
+.bootstrap-select > .dropdown-toggle:focus {
+  border-color: var(--primary-purple) !important;
+  box-shadow: 0 0 8px var(--purple-glow) !important;
+}
+
+/* Fix for dropdown header text */
+.dropdown-header {
+  color: #000000 !important;
+  font-weight: 600 !important;
+  background: rgba(156, 39, 176, 0.1) !important;
+}
+
+/* NEW CRITICAL FIX: Shiny selectInput dropdown toggle visibility */
+.selectize-control.single .selectize-input,
+.selectize-control.multi .selectize-input {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 2px solid var(--border-dark) !important;
+}
+
+.selectize-control.single .selectize-input input,
+.selectize-control.multi .selectize-input input {
+  color: #000000 !important;
+}
+
+.selectize-control.single .selectize-input .item,
+.selectize-control.multi .selectize-input .item {
+  color: #000000 !important;
+}
+
+.selectize-control.single .selectize-input .item[data-value=""] {
+  color: #666666 !important;
+}
+
+.selectize-control.single .selectize-input:after {
+  border-color: #000000 transparent transparent transparent !important;
+}
+
+.selectize-control.single .selectize-input.dropdown-active:after {
+  border-color: transparent transparent #000000 transparent !important;
+}
+
+/* NEW: Fix for selectize dropdown menu */
+.selectize-dropdown {
+  background: #ffffff !important;
+  border: 2px solid var(--primary-purple) !important;
+  color: #000000 !important;
+}
+
+.selectize-dropdown .option,
+.selectize-dropdown .create {
+  color: #000000 !important;
+  background: transparent !important;
+}
+
+.selectize-dropdown .option:hover,
+.selectize-dropdown .create:hover,
+.selectize-dropdown .active {
+  background: var(--primary-purple) !important;
+  color: #ffffff !important;
+}
+
+.selectize-dropdown .selected {
+  background: var(--secondary-purple) !important;
+  color: #ffffff !important;
+}
+
+/* NEW: Fix for regular select elements */
+select.form-control {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 2px solid var(--border-dark) !important;
+}
+
+select.form-control option {
+  background: #ffffff !important;
+  color: #000000 !important;
+}
+
+/* NEW: Fix for Shiny widget dropdown toggles */
+.shiny-bound-output .btn-default,
+.shiny-bound-output .bootstrap-select .btn-default {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 2px solid var(--border-dark) !important;
+}
+
+.shiny-bound-output .bootstrap-select .filter-option {
+  color: #000000 !important;
+}
+
+/* NEW: Fix for all dropdown toggle buttons */
+.dropdown-toggle {
+  background: #ffffff !important;
+  color: #000000 !important;
+}
+
+.dropdown-toggle .filter-option {
+  color: #000000 !important;
+}
+
+/* NEW: Comprehensive fix for any select input */
+.select-input,
+.selectize-input,
+.selectize-control .selectize-input,
+.bootstrap-select .dropdown-toggle {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 2px solid var(--border-dark) !important;
+}
+
+.select-input:focus,
+.selectize-input.focus,
+.bootstrap-select .dropdown-toggle:focus {
+  border-color: var(--primary-purple) !important;
+  box-shadow: 0 0 8px var(--purple-glow) !important;
+}
+
+/* FINAL VISIBILITY FIXES: ensure subject/student dropdown options are clearly visible */
+/* Make inner option text for bootstrap-select black and readable */
+.bootstrap-select .dropdown-menu.inner li a span.text {
+  color: #000000 !important;
+}
+
+/* Disabled items get muted color */
+.bootstrap-select .dropdown-menu.inner li.disabled a span.text {
+  color: #6c757d !important;
+}
+
+/* Ensure the search box inside dropdown is readable */
+.bootstrap-select .bs-searchbox input {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 1px solid var(--border-dark) !important;
+}
+
+/* Guard against any accidental zero-height list items */
+.bootstrap-select .dropdown-menu.inner li a {
+  line-height: 1.4 !important;
+  min-height: 28px !important;
+}
+
+/* Selectize dropdown content text safety */
+.selectize-dropdown .option, .selectize-dropdown .item, .selectize-input .item {
+  color: #000000 !important;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .sidebar-section {
+    margin: 8px 4px;
+    padding: 12px;
+  }
+  
+  .sidebar-section strong {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+}
+
+/* Additional dark theme elements */
+.skin-blue .main-sidebar .sidebar-menu > li > a {
+  color: var(--text-muted);
+  transition: all 0.3s ease;
+}
+
+.skin-blue .main-sidebar .sidebar-menu > li > a:hover {
+  color: var(--primary-purple-light);
+  background: rgba(156, 39, 176, 0.1);
+}
+
+.skin-blue .main-sidebar .sidebar-menu > li.active > a {
+  color: var(--text-light);
+  background: var(--primary-purple);
+  box-shadow: 0 2px 8px var(--purple-glow);
+}
+
+/* USER PREFERENCE: Black selector buttons with white text (collapsed state) */
+/* Bootstrap-select toggle/button */
+.bootstrap-select > .dropdown-toggle,
+.bootstrap-select .btn-default,
+.dropdown-toggle {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 2px solid var(--border-dark) !important;
+}
+
+/* Text inside the toggle (selected item/placeholder) */
+.bootstrap-select .filter-option,
+.dropdown-toggle .filter-option,
+.bootstrap-select .bs-placeholder {
+  color: #ffffff !important;
+}
+
+/* Hover/focus states keep contrast */
+.bootstrap-select > .dropdown-toggle:hover,
+.bootstrap-select > .dropdown-toggle:focus,
+.dropdown-toggle:hover,
+.dropdown-toggle:focus {
+  background: #111111 !important;
+  color: #ffffff !important;
+  border-color: var(--primary-purple) !important;
+  box-shadow: 0 0 8px var(--purple-glow) !important;
+}
+
+/* Selectize input (used by selectInput/selectizeInput) */
+.selectize-control .selectize-input {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 2px solid var(--border-dark) !important;
+}
+.selectize-control .selectize-input input,
+.selectize-control .selectize-input .item {
+  color: #ffffff !important;
+}
+.selectize-control.single .selectize-input:after {
+  border-color: #ffffff transparent transparent transparent !important;
+}
+.selectize-control.single .selectize-input.dropdown-active:after {
+  border-color: transparent transparent #ffffff transparent !important;
+}
